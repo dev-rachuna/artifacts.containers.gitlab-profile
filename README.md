@@ -6,7 +6,7 @@
 
 ## Containers
 
-::include{file=.gitlab/containers.md}
+::include{file=containers.md}
 
 ---
 
