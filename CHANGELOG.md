@@ -1,3 +1,9 @@
+## [1.1.1](https://gitlab.com/dev.rachuna/artifacts/containers/gitlab-profile/compare/1.1.0...1.1.1) (2026-06-15)
+
+### 🐛 Bug Fixes 🐛
+
+* Dodanie nowego obrazu dockerowego trivy ([230abff](https://gitlab.com/dev.rachuna/artifacts/containers/gitlab-profile/commit/230abff18cd708b75ba3e34bec65ba4060966654))
+
 ## [1.1.0](https://gitlab.com/dev.rachuna/artifacts/containers/gitlab-profile/compare/1.0.0...1.1.0) (2026-05-29)
 
 ### ✨ Features ✨
