@@ -28,6 +28,11 @@
 <td>Kontener z narzędziem opentofu</td>
 </tr>
 <tr>
+<td><a href="https://gitlab.com/dev.rachuna/artifacts/containers/playwright">playwright</a></td>
+<td><a href="https://gitlab.com/dev.rachuna/artifacts/containers/playwright/-/releases"><img src="https://gitlab.com/dev.rachuna/artifacts/containers/playwright/-/badges/release.svg" alt=""></a></td>
+<td>Kontener z narzędziem playwright</td>
+</tr>
+<tr>
 <td><a href="https://gitlab.com/dev.rachuna/artifacts/containers/python">python</a></td>
 <td><a href="https://gitlab.com/dev.rachuna/artifacts/containers/python/-/releases"><img src="https://gitlab.com/dev.rachuna/artifacts/containers/python/-/badges/release.svg" alt=""></a></td>
 <td>Kontener z python, wykorzystywany w procesach budowania kontenerów w środowisku GitLab CI.</td>
@@ -36,6 +41,11 @@
 <td><a href="https://gitlab.com/dev.rachuna/artifacts/containers/semantic-release">semantic-release</a></td>
 <td><a href="https://gitlab.com/dev.rachuna/artifacts/containers/semantic-release/-/releases"><img src="https://gitlab.com/dev.rachuna/artifacts/containers/semantic-release/-/badges/release.svg" alt=""></a></td>
 <td>Kontener z narzędziem semantic-release</td>
+</tr>
+<tr>
+<td><a href="https://gitlab.com/dev.rachuna/artifacts/containers/trivy">trivy</a></td>
+<td><a href="https://gitlab.com/dev.rachuna/artifacts/containers/trivy/-/releases"><img src="https://gitlab.com/dev.rachuna/artifacts/containers/trivy/-/badges/release.svg" alt=""></a></td>
+<td>Kontener z narzędziem trivy</td>
 </tr>
 </tbody>
 </table>
